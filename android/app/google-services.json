@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "185751204715",
+    "project_id": "taskapp-da900",
+    "storage_bucket": "taskapp-da900.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:185751204715:android:5ec85a7800b9bda304522e",
+        "android_client_info": {
+          "package_name": "com.example.taskapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXdw4asVV_ZMPmVI8YwI_TEHO0ICCy6w8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

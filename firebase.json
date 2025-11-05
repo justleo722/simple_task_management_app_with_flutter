@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"taskapp-da900","appId":"1:185751204715:android:5ec85a7800b9bda304522e","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"taskapp-da900","configurations":{"android":"1:185751204715:android:5ec85a7800b9bda304522e","ios":"1:185751204715:ios:8ae4b6419983608e04522e"}}}}}}
